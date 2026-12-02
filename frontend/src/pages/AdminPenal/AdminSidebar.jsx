@@ -22,11 +22,12 @@ function AdminSidebar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const menuItems = [
-    { name: "Dashboard", path: "/admin/dashboard", icon: <MdDashboard /> },
-    { name: "Users", path: "/admin/users", icon: <MdPeople /> },
-    { name: "Products", path: "/admin/products", icon: <MdInventory /> },
-    { name: "Orders", path: "/admin/orders", icon: <MdShoppingCart /> },
-    { name: "Categories", path: "/admin/categories", icon: <MdCategory /> }
+    { name: "Dashboard Overview", path: "/admin/dashboard", icon: <MdDashboard /> },
+    { name: "Products Management", path: "/admin/products", icon: <MdInventory /> },
+    { name: "Categories Management", path: "/admin/categories", icon: <MdCategory /> },
+    { name: "Orders Management", path: "/admin/orders", icon: <MdShoppingCart /> },
+    { name: "Customers", path: "/admin/users", icon: <MdPeople /> }
+
   ];
 
   const handleLogout = () => {

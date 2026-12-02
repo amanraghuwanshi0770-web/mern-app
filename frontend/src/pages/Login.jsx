@@ -65,8 +65,7 @@ function Login() {
           <PasswordField label="Password" name="password" value={password}
             onChange={(e) => {
               setPassword(e.target.value);
-              setPasswordError("")}}
-            placeholder="Enter password" error={passwordError}/>
+              setPasswordError("")}}  placeholder="Enter password" error={passwordError}/>
 
             <div className="forgot-password-link">
             <Link to="/forgot-password"> Forgot Password?</Link>
